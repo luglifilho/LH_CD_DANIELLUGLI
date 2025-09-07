@@ -31,8 +31,8 @@ scikit-learn==1.7.1
 
 1. Clone este repositório:
 ```bash
-git clone https://github.com/seu-usuario/desafio-cientista-de-dados.git
-cd desafio-cientista-de-dados
+git clone https://github.com/luglifilho/LH_CD_DANIELLUGLI.git
+cd LH_CD_DANIELLUGLI
 ```
 
 2. Instale as dependências:
