@@ -39,7 +39,7 @@ cd LH_CD_DANIELLUGLI
 ```bash
 pip install -r requisitos.txt
 ```
-##Observação: Os requisitos estão configurados para funcionar com o python v. 3.X.X, caso utilize uma versão anterior a essa, será necessário adequar as versões dos requisitos.
+#### Observação: Os requisitos estão configurados para funcionar com o python v. 3.X.X, caso utilize uma versão anterior a essa, será necessário adequar as versões dos requisitos.
 
 ## Execução
 
@@ -91,6 +91,6 @@ A análise exploratória revelou insights importantes sobre os filmes, incluindo
 - **Métricas de performance**: MSE = 0.0389, R² = 0.4082
 - **Previsão para "The Shawshank Redemption"**: 8.76
 
-##Autor
+## Autor
 
-- Daniel Lugli Filho
+###  Daniel Lugli Filho
